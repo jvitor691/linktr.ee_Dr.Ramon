@@ -12,9 +12,10 @@ Site estático, sem build:
 
 ## O que ainda falta
 
+O cartão "Agendamento online" leva ao WhatsApp por enquanto; quando houver um sistema de agendamento, é só trocar o link.
+
 Procure por `TODO` e `[colchetes]` no `index.html`:
 
-- link do agendamento online (ou apague esse cartão)
 - endereço e link do Google Maps do consultório
 
 ## Ver localmente
