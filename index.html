@@ -11,7 +11,7 @@
   <meta property="og:image" content="assets/ramom.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Montserrat:wght@600&family=Tenor+Sans&display=swap" rel="stylesheet">
   <link rel="preload" href="assets/fonts/PTSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/PTSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -23,14 +23,8 @@
     <span class="stripes stripes--br" aria-hidden="true"><i></i><i></i></span>
     <span class="watermark" aria-hidden="true">RM</span>
 
-    <div class="brand" data-anim="brand">
-      <span class="brand__mono">RM</span>
-      <span class="brand__text">
-        <small>Dr.</small>
-        Ramom Mesquita
-        <em>Cirurgião-Dentista</em>
-      </span>
-    </div>
+    <img class="brand" data-anim="brand" src="assets/logo-branca.png" width="1000" height="339"
+         alt="Dr. Ramom Mesquita, Cirurgião-Dentista">
 
     <!-- Dente 3D feito em código (Three.js). Some se o aparelho não suportar WebGL. -->
     <canvas class="tooth3d" id="tooth3d" aria-hidden="true"></canvas>
@@ -134,8 +128,8 @@
     </nav>
 
     <footer class="footer" data-anim="footer">
-      <span class="footer__mono">RM</span>
-      <p>Dr. Ramom Mesquita · Cirurgião-Dentista<br>CRO/CE 15347 · Fortaleza</p>
+      <img class="footer__logo" src="assets/logo-azul.png" width="1000" height="339" alt="Logo RM, Dr. Ramom Mesquita" loading="lazy">
+      <p>CRO/CE 15347 · Fortaleza</p>
       <small>© <span id="ano">2026</span></small>
     </footer>
   </main>

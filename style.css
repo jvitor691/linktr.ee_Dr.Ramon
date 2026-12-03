@@ -22,7 +22,9 @@
   --paper: #ffffff;
   --soft: #f3f7fc;
   --radius: 18px;
-  --serif: "Cormorant Garamond", Georgia, serif; /* só no monograma RM */
+  --serif: "Bodoni Moda", Didot, "GFS Didot", "Bodoni 72", serif; /* monograma RM */
+  --name: "Tenor Sans", "PT Sans", sans-serif; /* nome DR. RAMOM MESQUITA */
+  --list: "Montserrat", "PT Sans", sans-serif; /* lista de procedimentos */
   --sans: "PT Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
@@ -57,9 +59,10 @@ body {
   top: 92px;
   transform: translateX(-50%);
   font-family: var(--serif);
-  font-size: 300px;
+  font-size: 280px;
+  font-weight: 400;
   line-height: 1;
-  letter-spacing: -.06em;
+  letter-spacing: -.1em;
   color: rgba(255, 255, 255, .07);
   pointer-events: none;
   user-select: none;
@@ -74,37 +77,17 @@ body {
 
 .brand {
   position: absolute;
-  top: calc(28px + env(safe-area-inset-top));
+  top: calc(26px + env(safe-area-inset-top));
   left: 50%;
   transform: translateX(-50%);
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  white-space: nowrap;
+  width: 270px;
+  height: auto;
   z-index: 2;
 }
-.brand__mono {
-  font-family: var(--serif);
-  font-size: 42px;
-  line-height: 1;
-  letter-spacing: -.08em;
-  padding-right: 4px;
-}
-.brand__text {
-  display: flex;
-  flex-direction: column;
-  font-size: 13px;
-  font-weight: 400;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  line-height: 1.25;
-}
-.brand__text small { font-size: 10px; letter-spacing: .2em; opacity: .9; }
-.brand__text em { font-style: normal; font-size: 8.5px; letter-spacing: .24em; opacity: .85; }
 
 .tooth3d {
   position: absolute;
-  top: 100px;
+  top: 122px;
   right: 0;
   width: 150px;
   height: 150px;
@@ -200,9 +183,11 @@ body {
 .intro { text-align: center; }
 .intro h1 {
   margin: 0;
-  font-weight: 700;
-  font-size: 30px;
-  letter-spacing: -.01em;
+  font-family: var(--name);
+  font-weight: 400;
+  font-size: 25px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
   line-height: 1.1;
   color: var(--navy);
 }
@@ -339,14 +324,15 @@ a.card:focus-visible, .card__toggle:focus-visible, .socials a:focus-visible {
   border-radius: 999px;
   background: var(--soft);
   border: 1px solid var(--line);
+  font-family: var(--list);
   font-size: 12.5px;
-  font-weight: 400;
+  font-weight: 600;
   color: var(--navy);
 }
 
 /* Rodapé */
 .footer { margin-top: 34px; text-align: center; color: var(--muted); }
-.footer__mono { font-family: var(--serif); font-size: 30px; letter-spacing: -.08em; color: var(--navy); }
+.footer__logo { display: block; width: 170px; height: auto; margin: 0 auto 4px; }
 .footer p { margin: 6px 0 0; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; line-height: 1.7; }
 .footer small { display: block; margin-top: 8px; font-size: 11px; }
 

@@ -9,7 +9,8 @@ Site estático, sem build:
 - `js/main.js`: animações com GSAP (carregado por CDN)
 - `js/dente3d.js`: molar 3D feito em código com Three.js (carregado por CDN). Se o aparelho não tiver WebGL, ele simplesmente não aparece
 - `assets/ramom.webp`: foto recortada
-- `assets/fonts/`: fonte PT Sans (licença OFL)
+- `assets/logo-branca.png` e `assets/logo-azul.png`: logo RM
+- Fontes: Bodoni Moda (monograma RM), Tenor Sans (nome), Montserrat SemiBold (procedimentos) pelo Google Fonts, e PT Sans (textos) em `assets/fonts/`
 
 ## O que ainda falta
 
