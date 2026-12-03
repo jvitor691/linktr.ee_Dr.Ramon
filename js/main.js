@@ -38,7 +38,7 @@
       .from('.stripes--tl i', { xPercent: -140, duration: 0.7, stagger: 0.08 }, 0.1)
       .from('[data-anim="brand"]', { y: -16, autoAlpha: 0, duration: 0.7 }, 0.15)
       .from('[data-anim="photo"]', { y: 60, autoAlpha: 0, duration: 0.9 }, 0.25)
-      .from('[data-anim="badge"]', { x: -30, autoAlpha: 0, duration: 0.6 }, 0.6)
+      .from('[data-anim="badge"]', { scale: 0.4, rotation: -90, autoAlpha: 0, duration: 0.9, ease: 'back.out(1.6)' }, 0.6)
       .from('[data-anim="intro"] > *', { y: 14, autoAlpha: 0, duration: 0.55, stagger: 0.07 }, 0.5)
       .from('[data-anim="card"]', { y: 22, autoAlpha: 0, duration: 0.55, stagger: 0.08 }, 0.7)
       .from('[data-anim="footer"]', { autoAlpha: 0, duration: 0.6 }, 1.1);

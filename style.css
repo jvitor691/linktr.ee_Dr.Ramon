@@ -85,78 +85,56 @@ body {
   z-index: 2;
 }
 
-.tooth3d {
+/* Selo "Agenda aberta" */
+.seal {
   position: absolute;
-  top: 122px;
-  right: 0;
-  width: 150px;
-  height: 150px;
-  z-index: 2;
-}
-
-.agenda {
-  position: absolute;
-  left: 14px;
-  bottom: 62px;
+  right: 4px;
+  bottom: 60px;
   z-index: 3;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 14px 10px 10px;
-  border-radius: 16px;
-  background: rgba(255, 255, 255, .16);
-  border: 1px solid rgba(255, 255, 255, .35);
-  -webkit-backdrop-filter: blur(14px) saturate(140%);
-  backdrop-filter: blur(14px) saturate(140%);
-  box-shadow: 0 14px 30px rgba(5, 20, 60, .3);
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
   color: #fff;
   text-decoration: none;
+  filter: drop-shadow(0 14px 24px rgba(5, 20, 60, .35));
 }
-.agenda__icon {
-  display: grid;
-  place-items: center;
-  width: 38px;
-  height: 38px;
-  border-radius: 12px;
-  background: #fff;
-  color: var(--blue);
+.seal__ring {
+  width: 100%;
+  height: 100%;
+  animation: seal-spin 16s linear infinite;
 }
-.agenda__icon svg { width: 20px; height: 20px; }
-.agenda__text { display: flex; flex-direction: column; line-height: 1.2; }
-.agenda__text strong {
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+.seal__bg {
+  fill: rgba(11, 47, 122, .55);
+  stroke: rgba(255, 255, 255, .55);
+  stroke-width: 1;
 }
-.agenda__text span {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 3px;
-  font-size: 12.5px;
-  opacity: .92;
+.seal__inner-line { fill: none; stroke: rgba(255, 255, 255, .35); stroke-width: 1; }
+.seal__ring text {
+  fill: #fff;
+  font-family: var(--name);
+  font-size: 10.5px;
+  letter-spacing: .5px;
 }
-.agenda__dot {
-  position: relative;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #4ade80;
-}
-.agenda__dot::after {
-  content: "";
+.seal__core {
   position: absolute;
   inset: 0;
+  margin: auto;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
   border-radius: 50%;
-  background: #4ade80;
-  animation: pulse 1.8s ease-out infinite;
+  background: #fff;
+  color: var(--navy);
+  transition: transform .25s ease;
 }
-@keyframes pulse {
-  from { transform: scale(1); opacity: .8; }
-  to { transform: scale(2.8); opacity: 0; }
+.seal__core svg { width: 22px; height: 22px; }
+.seal:hover .seal__core { transform: rotate(45deg); }
+.seal:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@keyframes seal-spin { to { transform: rotate(360deg); } }
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .seal { -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 }
-.agenda:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 
 .hero__photo {
   position: absolute;
@@ -348,5 +326,5 @@ a.card:focus-visible, .card__toggle:focus-visible, .socials a:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
   .card, .card__chev { transition: none; }
-  .agenda__dot::after { animation: none; }
+  .seal__ring { animation: none; }
 }
