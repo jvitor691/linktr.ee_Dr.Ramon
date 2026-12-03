@@ -1,18 +1,25 @@
-# Links do Dr. Ramon
+# Links do Dr. Ramom Mesquita
 
-Página de links (estilo Linktree) do Dr. Ramon: foto, nome, especialidade e botões para WhatsApp, agendamento online, Instagram e endereço do consultório.
+Página de links (estilo Linktree) do Dr. Ramom Mesquita, Cirurgião-Dentista em Fortaleza (CRO/CE 15347): foto, marca RM, botões para WhatsApp, agendamento online, procedimentos, Instagram e localização.
 
-É um site estático, sem build: só `index.html`, `style.css` e a pasta `assets/`.
+Site estático, sem build:
 
-## Como editar
+- `index.html`: conteúdo da página
+- `style.css`: visual (as cores da marca ficam no topo, em `:root`)
+- `js/main.js`: animações com GSAP (carregado por CDN)
+- `js/dente3d.js`: dente 3D feito em código com Three.js (carregado por CDN). Se o aparelho não tiver WebGL, ele simplesmente não aparece
+- `assets/ramom.webp`: foto recortada
 
-- Os dados que ainda faltam estão no `index.html` marcados com `TODO` e entre `[colchetes]`.
-- A foto vai em `assets/foto.jpg` (quadrada, pelo menos 400x400). Sem ela, aparece a inicial "R".
-- As cores ficam no topo do `style.css`, nas variáveis `:root`.
+## O que ainda falta
+
+Procure por `TODO` e `[colchetes]` no `index.html`:
+
+- link do agendamento online (ou apague esse cartão)
+- endereço e link do Google Maps do consultório
 
 ## Ver localmente
 
-Abra o `index.html` no navegador, ou rode `python3 -m http.server` na pasta e acesse http://localhost:8000.
+Rode `python3 -m http.server` nesta pasta e acesse http://localhost:8000 (o dente 3D precisa de servidor, não abre direto do arquivo).
 
 ## Publicar
 
