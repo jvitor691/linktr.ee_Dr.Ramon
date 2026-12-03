@@ -7,8 +7,9 @@ Site estático, sem build:
 - `index.html`: conteúdo da página
 - `style.css`: visual (as cores da marca ficam no topo, em `:root`)
 - `js/main.js`: animações com GSAP (carregado por CDN)
-- `js/dente3d.js`: dente 3D feito em código com Three.js (carregado por CDN). Se o aparelho não tiver WebGL, ele simplesmente não aparece
+- `js/dente3d.js`: molar 3D feito em código com Three.js (carregado por CDN). Se o aparelho não tiver WebGL, ele simplesmente não aparece
 - `assets/ramom.webp`: foto recortada
+- `assets/fonts/`: fonte PT Sans (licença OFL)
 
 ## O que ainda falta
 
