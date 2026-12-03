@@ -24,6 +24,14 @@ Procure por `TODO` e `[colchetes]` no `index.html`:
 
 Rode `python3 -m http.server` nesta pasta e acesse http://localhost:8000 .
 
-## Publicar
+## Publicar na Vercel
 
-Funciona em qualquer hospedagem estática (GitHub Pages, Vercel, Netlify).
+O repositório já está pronto: é um site estático, sem build, e o `vercel.json` só ajusta cache e cabeçalhos.
+
+1. Entre em https://vercel.com/new e faça login com o GitHub.
+2. Em "Import Git Repository", escolha `linktr.ee_Dr.Ramon` e clique em Import.
+3. Deixe "Framework Preset" como **Other**, sem Build Command e sem Output Directory.
+4. Clique em **Deploy**. Em cerca de um minuto sai um link `*.vercel.app`.
+5. (Opcional) Em Settings > Domains, ligue um domínio próprio.
+
+Depois disso, cada atualização enviada para o branch `main` publica sozinha.
